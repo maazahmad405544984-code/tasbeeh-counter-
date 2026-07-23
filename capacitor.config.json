@@ -1,0 +1,6 @@
+{
+"appId": "com.tasbeeh.counter",
+"appName": "Digital Tasbeeh",
+"webDir": ".",
+"bundledWebRuntime": false
+}
